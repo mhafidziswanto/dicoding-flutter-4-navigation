@@ -1,5 +1,8 @@
-import 'package:flutter_app/screen/detail_screen.dart';
 import 'package:flutter/material.dart';
+// import 'package:flutter_app/scrollable_widget/listview_default_widget.dart';
+// import 'package:flutter_app/scrollable_widget/listview_builder_widget.dart';
+import 'package:flutter_app/scrollable_widget/listview_separated_widget.dart';
+// import 'package:flutter_app/scrollable_widget/listview_dynamic_widget.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,10 +14,14 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Wisata Bandung',
-      /// Kamu bisa ganti widget-nya sesuai keinginan.
-      // home: const RainbowWidget(),
-      home: const DetailScreen(),
+      title: 'Flutter Demo',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+      ),
+      // home: const ListViewDynamicWidget(),
+      home: const ListViewSeparatedWidget(),
+      // home: const ListViewBuilderWidget(),
+      // home: const ListViewDefaultWidget(),
     );
   }
 }
